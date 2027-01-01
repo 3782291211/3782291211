@@ -7,6 +7,8 @@
 
 **3782291211** is pronounced *three seven eight, two two nine, twelve eleven*. GitHub numbers everything: issues, pull requests, me. I’m the one who builds AI features, cloud back ends and the interfaces in front of them, mostly in C# and .NET.
 
+My website is [3782291211.vercel.app](https://3782291211.vercel.app). That address, for some reason, was still available.
+
 For a while I tried a human name, with letters and everything. But by then the number had become more relatable than my real name, so I rolled back the change.
 
 <pre>
@@ -21,10 +23,10 @@ After hours I mod games. It’s the same job, with more zombies. There’s a Res
 
 ### Get your own number
 
-Every name has a number, and every number has a face. I didn’t catch your name, so I’ve put you down as “reader”.
+Every name has a number, and every number has a face. I didn’t catch your name, so I’ve picked a number for you.
 
 <!-- number machine -->
-<p><img src="images/your-number.svg" width="420" alt="Pleased to meet you, 653517270. Beside it is that number’s face: a small pixelated creature with pointed ears."></p>
+<p><a href="https://3782291211.vercel.app/about#machine"><img src="https://3782291211.vercel.app/api/number" width="448" alt="Pleased to meet you, followed by a number picked just for you and the face that goes with it. Follow the link to get one for your own name."></a></p>
 
 <details>
 <summary><b>Could I have a different one?</b></summary>
@@ -74,7 +76,7 @@ Speaking.
 <summary><b>Can I use my own name?</b></summary>
 <br>
 
-You can, but not in here: GitHub won’t let a README run anything. So here’s the whole machine in C#, to run on your own computer. Your old name isn’t sent anywhere.
+You can, but not in here: GitHub won’t let a README run anything. There’s a machine for it [on my website](https://3782291211.vercel.app/about#machine), or here’s the whole thing in C#, to run on your own computer. Either way, your old name isn’t sent anywhere.
 
 ```csharp
 var name = string.Join(' ', args).Trim().ToLowerInvariant();
