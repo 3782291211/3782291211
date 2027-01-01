@@ -5,7 +5,7 @@
   </picture></a>
 </p>
 
-**3782291211** is pronounced *three seven eight, two two nine, twelve eleven*. Just don’t try to say that while stirring your tea. The last person who did is now **652998636**, and a cat.
+**3782291211** is pronounced *three seven eight, two two nine, twelve eleven*. Just don’t try to say that three times while stirring your tea. The last person who did is now **652998636**, and a cat.
 
 My website is [3782291211.vercel.app](https://3782291211.vercel.app). That address, for some reason, was still available.
 
