@@ -120,6 +120,32 @@ Novelists have a nom de plume. I have a *nom de nombre*.
 </details>
 
 <details>
+<summary><b>How you become a number</b></summary>
+<br>
+
+**By typing your name, you agree to stop using it.** From now on it’s null and void, on all occasions whatsoever, including birthdays. Please allow 28 days for your family to get used to it. You won’t miss it yourself: computers store letters as numbers, so you’ve been one all along. Several, in fact.
+
+**Your letters will be stirred until they’re no longer a name.** The procedure, FNV-1a, is set out in [RFC 9923](https://www.rfc-editor.org/rfc/rfc9923.html), which is as official as the internet gets. It starts with 2166136261. Each letter is XORed in, the result is multiplied by 16777619, and only the last 32 bits are kept. This is what happened to Steve:
+
+| Letter | Stored as | Steve, so far |
+| :-- | --: | --: |
+| s | 115 | 4127999362 |
+| t | 116 | 1263673922 |
+| e | 101 | 3108750181 |
+| v | 118 | 3309573865 |
+| e | 101 | **372211300** |
+
+If you’re not Steve, the small print [on my website](https://3782291211.vercel.app/about#machine) will show you what happens to you.
+
+**A face will be issued to match. Please stop using the old one.** The next section explains where it comes from.
+
+**This is permanent, and valid in all 32 bits.** That isn’t a policy, it’s maths. Endless names lead to each number, so nobody can work out which one was yours.
+
+**You may have to share.** There are only 4,294,967,296 numbers to go round, and over eight billion of you.
+
+</details>
+
+<details>
 <summary><b>How a number gets a face</b></summary>
 <br>
 
