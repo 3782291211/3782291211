@@ -1,11 +1,11 @@
 <p>
-  <picture>
+  <a href="https://3782291211.vercel.app/about#machine"><picture>
     <source media="(max-width: 500px)" srcset="images/hello-phone.svg">
-    <img src="images/hello.svg" width="100%" alt="Hello, my name is 3782291211. All the normal names were taken. A small pixelated face peers over the end of the number.">
-  </picture>
+    <img src="images/hello.svg" width="100%" alt="Hello, my name is 3782291211. A small pixelated face peers over the end of the number. Still using a name? Upgrade to a number.">
+  </picture></a>
 </p>
 
-**3782291211** is pronounced *three seven eight, two two nine, twelve eleven*. GitHub numbers everything: issues, pull requests, me. I’m the one who builds AI features, cloud back ends and the interfaces in front of them, mostly in C# and .NET.
+**3782291211** is pronounced *three seven eight, two two nine, twelve eleven*. Just don’t try to say that while stirring your tea. The last person who did is now **652998636**, and a cat.
 
 My website is [3782291211.vercel.app](https://3782291211.vercel.app). That address, for some reason, was still available.
 
