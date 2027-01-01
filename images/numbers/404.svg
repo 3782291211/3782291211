@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="120" height="120" viewBox="0 0 120 120">
+  <title>404</title>
+  <rect x=".75" y=".75" width="118.5" height="118.5" rx="11.25" fill="#0a0714" stroke="#4a3f6c" stroke-width="1.5"/>
+  <path fill="#e1712f" shape-rendering="crispEdges" transform="translate(20 20) scale(10)" d="M0 5h1v1h-1zM7 5h1v1h-1zM0 6h1v1h-1zM3 6h1v1h-1zM4 6h1v1h-1zM7 6h1v1h-1zM2 7h1v1h-1zM5 7h1v1h-1z"/>
+</svg>
